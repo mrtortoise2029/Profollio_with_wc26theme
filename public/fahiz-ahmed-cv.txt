@@ -1,0 +1,21 @@
+FAHIZ AHMED
+Creative Engineer / Interactive Builder
+
+SUMMARY
+Frontend-focused developer creating cinematic, motion-rich digital experiences with strong visual storytelling.
+
+CORE SKILLS
+- React
+- Three.js / React Three Fiber
+- GSAP
+- Framer Motion
+- Responsive UI Systems
+- Performance-aware frontend implementation
+
+FOCUS
+- Premium portfolio and landing experiences
+- Interactive storytelling
+- UI architecture with motion direction
+
+CONTACT
+Use the contact section of the portfolio for project inquiries.
